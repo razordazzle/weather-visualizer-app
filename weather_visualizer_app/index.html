@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <div class="sun-glow"></div>
+  <div class="rain"></div>
+  <body>
+    <div class="container">
+      <div class="weather_container">
+        <div class="temp"><p>20</p></div>
+        <div class="time_location">
+          <p id="location">Delhi</p>
+          <p id="date_time">12:58 - Monday 2022-09-26</p>
+        </div>
+        <div class="condition">
+          <img id="weather_icon" src="" alt=""/>
+          <p>Mist</p>
+        </div>
+      </div>
+    </div>
+    <nav>
+      <form>
+        <input type="text" placeholder="Search for a location" class="search_area"/>
+        <button type="submit">Search</button>
+      </form>
+    </nav>
+  </body>
+  <script src="script.js"></script>
+</html>
